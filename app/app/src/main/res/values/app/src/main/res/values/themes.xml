@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.OmniChat" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#C85A32</item>
+        <item name="colorPrimaryVariant">#2B2118</item>
+        <item name="colorOnPrimary">#F3EBD8</item>
+        <item name="android:statusBarColor">#2B2118</item>
+        <item name="android:navigationBarColor">#E6DAC3</item>
+    </style>
+</resources>
